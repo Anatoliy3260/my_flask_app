@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Мой сайт</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Добро пожаловать на мой сайт!</h1>
+        <p>Это мое первое Flask приложение</p>
+        <img src="{{ url_for('static', filename='images/example.jpg') }}" alt="Пример" width="300">
+    </div>
+</body>
+</html>
